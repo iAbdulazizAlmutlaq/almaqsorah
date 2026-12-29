@@ -1,5 +1,5 @@
-# المقصورة · نموذج أولي
+# المقصورة
 
-A trial of the website, with its requests board. `index.html` holds the switch between the two, `site.html` is the website and `board.html` the board. Requests stay in the open page and are never sent anywhere. Names on the board are fictional.
+The new website. The requests board is at `/dashboard`. This copy has no server: requests stay in the visitor's own browser and are never sent anywhere. Names on the board are fictional.
 
 The WordPress theme is kept separately.
